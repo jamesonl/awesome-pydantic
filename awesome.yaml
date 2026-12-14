@@ -348,3 +348,8 @@ repositories:
     category: Command-Line Interface
     name: Code Puppy
     description: An open-source, terminal-based AI coding agent built on Pydantic AI, with fully typed tool definitions and pydantic-validated settings, configuration, and plugin hooks.
+
+  - repo: https://github.com/gventino/kiroshi
+    category: Machine Learning
+    name: kiroshi
+    description: Typed image processing on top of OpenCV and NumPy, with pipelines as state machines, pydantic-validated step parameters and immutable frames, feature flags, tracing and experiments.
