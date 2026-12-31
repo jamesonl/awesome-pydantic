@@ -348,3 +348,8 @@ repositories:
     category: Command-Line Interface
     name: Code Puppy
     description: An open-source, terminal-based AI coding agent built on Pydantic AI, with fully typed tool definitions and pydantic-validated settings, configuration, and plugin hooks.
+
+  - name: pydantic-money
+    repo: https://github.com/vovanmix-oss/pydantic-money
+    description: Zero-dependency ISO 4217 minor-unit exact monetary types, Decimal arithmetic, currency allocation without penny drift, and JSON Schema serialization for Pydantic v2.
+    category: Utilities
